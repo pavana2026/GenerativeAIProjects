@@ -24,3 +24,4 @@ duckduckgo-search
 pymupdf
 arxiv
 wikipedia
+mysql-connector-python
