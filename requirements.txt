@@ -20,3 +20,7 @@ duckdb
 pandas
 openai
 langchain_groq
+duckduckgo-search
+pymupdf
+arxiv
+wikipedia
